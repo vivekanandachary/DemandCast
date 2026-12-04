@@ -2,6 +2,8 @@
 
 DemandCast forecasts daily product demand for the next 14 days, with a low and high range, and helps decide how much stock to keep.
 
+
+live demo:https://demandcast-y5rxdwdtytfps7ntxkffb3.streamlit.app/
 ## What it does
 - Creates 1,000 days of sample sales for 6 products, with growth, yearly pattern, weekends, holidays and promotions
 - Builds features from past sales (last value, 7 and 28 day averages) and from the day being predicted (weekday, month, holiday, promotion)
